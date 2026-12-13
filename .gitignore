@@ -9,3 +9,8 @@ Gemfile.lock
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Секрети: ключі API і змінні середовища не комітимо
+.env
+.env.*
+!.env.example
